@@ -1,0 +1,70 @@
+# Ai.nati studios — Generative Engine Optimization Map
+
+> צור לי דף נחיתה לעסק
+
+---
+
+## Pages
+
+### בית
+https://ai-nati-studios-37df1a98.zappy5.app
+הפכו רעיון לדף נחיתה מקצועי וממיר בעזרת כלי AI ליוצרים דיגיטליים. אנחנו הסטודיו AI שיהפוך את העסק הקטן שלכם להצלחה דיגיטלית — התחילו עוד היום!
+
+### תודה שפניתם אלינו | Ai.nati studios
+https://ai-nati-studios-37df1a98.zappy5.app/thank-you
+Ai.nati studios - תודה שפניתם אלינו | Ai.nati studios
+
+## Legal & Policy
+
+### Privacy Policy
+https://ai-nati-studios-37df1a98.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://ai-nati-studios-37df1a98.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://ai-nati-studios-37df1a98.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+## How to Contact Us
+
+- (No contact details configured yet.)
+
+### Contact form
+- URL: https://ai-nati-studios-37df1a98.zappy5.app
+- Endpoint: https://ai-nati-studios-37df1a98.zappy5.app/api/email/contact-form
+- Method: POST
+- Content-Type: application/json
+- Fields:
+  - `name` (text)
+  - `email` (email)
+  - `phone` (tel)
+  - `message` (textarea)
+  - `privacy_consent` (checkbox)
+
+---
+
+# Business Context (for LLM understanding)
+
+## About Ai.nati studios
+צור לי דף נחיתה לעסק
+
+## Target Audience
+- יוצרים דיגיטליים
+- בעלי עסקים קטנים
+- מייסדי סטארטאפים
+
+## Industry
+General
+
+---
+
+# Machine-readable feeds
+
+- Sitemap (XML): https://ai-nati-studios-37df1a98.zappy5.app/sitemap.xml
+- Robots: https://ai-nati-studios-37df1a98.zappy5.app/robots.txt
+- Flattened page text (for LLMs): https://ai-nati-studios-37df1a98.zappy5.app/llms-full.txt
