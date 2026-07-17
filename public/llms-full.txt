@@ -2,13 +2,13 @@
 
 צור לי דף נחיתה לעסק
 
-Source: https://ai-nati-studios-37df1a98.zappy5.app
+Source: https://example.com
 
 ---
 
 ## צרו דף נחיתה מושלם עם כלי AI — Ai.nati studios
 
-URL: https://ai-nati-studios-37df1a98.zappy5.app
+URL: https://example.com
 Description: הפכו רעיון לדף נחיתה מקצועי וממיר בעזרת כלי AI ליוצרים דיגיטליים. אנחנו הסטודיו AI שיהפוך את העסק הקטן שלכם להצלחה דיגיטלית — התחילו עוד היום!
 
 צרו דף נחיתה מושלם עם כלי AI — Ai.nati studios
@@ -681,7 +681,7 @@ Ai.nati Dashboard
 
 ## מדיניות פרטיות
 
-URL: https://ai-nati-studios-37df1a98.zappy5.app/privacy
+URL: https://example.com/privacy
 Description: מדיניות הפרטיות שלנו - כיצד אנו אוספים, משתמשים ומגנים על המידע שלכם
 
 מדיניות פרטיות
@@ -953,7 +953,7 @@ Ai.nati studios ("החברה", "אנו", "שלנו") מחויבת להגן על 
 
 ## הצהרת נגישות
 
-URL: https://ai-nati-studios-37df1a98.zappy5.app/accessibility
+URL: https://example.com/accessibility
 Description: הצהרת הנגישות שלנו - מחויבותנו לנגישות דיגיטלית
 
 הצהרת נגישות
@@ -1234,7 +1234,7 @@ Ai.nati studios מחויבת להנגיש את השירותים לכלל הצי�
 
 ## תנאי שימוש
 
-URL: https://ai-nati-studios-37df1a98.zappy5.app/terms
+URL: https://example.com/terms
 Description: תנאי השימוש באתר - הזכויות והחובות של המשתמשים
 
 תנאי שימוש
@@ -1534,7 +1534,7 @@ Ai.nati studios מספקת General דרך האתר. השירותים כפופי�
 
 ## תודה שפניתם אלינו | Ai.nati studios
 
-URL: https://ai-nati-studios-37df1a98.zappy5.app/thank-you
+URL: https://example.com/thank-you
 Description: Ai.nati studios - תודה שפניתם אלינו | Ai.nati studios
 
 תודה שפניתם אלינו | Ai.nati studios
